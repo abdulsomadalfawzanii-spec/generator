@@ -7,5 +7,5 @@ function executor() {
   let max = Math.max(myRandom1, myRandom2);
   let min = Math.min(myRandom1, myRandom2);
 
-  document.getElementById("result").innerHTML =`The first generated number is ${myRandom1} and the second is ${myRandom2}.The minimum between the two of them is ${min}.The final computation based on the assignment is ${myRandom1 * (myRandom1 + myRandom2)}`;
+  document.getElementById("result").innerHTML =`The first generated number is ${myRandom1} and the second is ${myRandom2}.The minimum between the two of them is ${min}.The final computation based on the assignment is ${min * (myRandom1 + myRandom2)}`;
 }
